@@ -1,15 +1,5 @@
-.. rdrand documentation master file, created by
-   sphinx-quickstart on Wed Dec  6 16:27:26 2017.
-   You can adapt this file completely to your liking, but it should at least
-   contain the root `toctree` directive.
-
 Documentation for the rdrand python module
 ==========================================
-
-.. toctree::
-   :maxdepth: 2
-   :caption: Contents:
-
 
 What is rdrand?
 ---------------
